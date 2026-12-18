@@ -5,7 +5,18 @@
 
 **[IoT 프로젝트 결과보고서 읽기](docs/report.pdf)** · 공개용 PDF 12쪽 · [시스템 개요](assets/system.svg)
 
+## 시연 영상 · 스마트폰으로 문 열기
+
+https://github.com/user-attachments/assets/1339f114-e120-4413-a33a-c3d9fa7a3d11
+
+**7초 · 무음**　앱에서 개방 버튼을 누르면 서보모터가 구동 팔을 회전시켜 손잡이를 내린다. 이어서 문이 열리는 모습을 실내 쪽에서 촬영했다.
+
+<details>
+<summary>시제품 사진 보기</summary>
+
 <p align="center"><img src="assets/prototype.png" width="680" alt="스마트폰 명령으로 구동 팔이 손잡이를 누르기 전과 후"><br><em>스마트폰 명령으로 구동 팔이 손잡이를 누르기 전과 후</em></p>
+
+</details>
 
 ## 시스템 구성
 
